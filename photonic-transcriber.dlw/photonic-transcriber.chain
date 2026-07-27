@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 150
 slug  : photonic-transcriber
-seal  : e014e0ca1aba046d73cd9cb93fa0aaf2b0cfd086271eb5ac0234e2ae2aca2881
-prev  : e333fe62c841091f4661752b9de3322498b3936f84961139080acfc0b8806834
-link  : 01f6b907c04d0be88a68eba8ccf6dcb3c1b41af99500788538840bdacf281298
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+seal  : 8b42a253528c988a86b939fcf0986183983710af9a0e6207c74b9bb0bfcc3a05
+prev  : f25585161e85bfccb7c08a4443176c9ed61c3096dfbf872d586ade2cdc5872da
+link  : c28da2e1322f516bb4eb8f0f252ed409d3562552d169eed2ef763aa9d46e5e6a
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
